@@ -1,0 +1,17 @@
+{
+  "name": "uprint",
+  "version": "1.0.0",
+  "description": "Design print products (business cards, flyers, bags, mugs, stickers) live in the customer's uPrint studio: connect with a pairing code, lay out text, shapes, logos and AI artwork, check print readiness and hand the design back for ordering.",
+  "author": {
+    "name": "uPrint"
+  },
+  "keywords": [
+    "print",
+    "design",
+    "business cards",
+    "mcp",
+    "uprint"
+  ],
+  "homepage": "https://github.com/MahmudEG/uprint-plugin",
+  "repository": "https://github.com/MahmudEG/uprint-plugin"
+}

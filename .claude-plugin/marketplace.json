@@ -1,0 +1,11 @@
+{
+  "name": "uprint",
+  "owner": { "name": "uPrint" },
+  "plugins": [
+    {
+      "name": "uprint",
+      "source": "./",
+      "description": "Design print products live in the uPrint studio with your AI agent."
+    }
+  ]
+}
