@@ -186,3 +186,7 @@ The connector itself (`/api/mcp`, the pairing sessions and the studio's "Connect
 - A running uPrint site. The connector is built into it.
 - Node.js 18 or newer, only for the local stdio server.
 - Optionally, `ANTHROPIC_API_KEY` set on the uPrint server, so `generate_artwork` draws real artwork. Without it, demo artwork is returned.
+
+## License
+
+[MIT](LICENSE) © 2026 MahmudEG. The uPrint name and logo are the property of uPrint and are not covered by this license.

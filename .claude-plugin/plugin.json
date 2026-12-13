@@ -13,5 +13,6 @@
     "uprint"
   ],
   "homepage": "https://github.com/MahmudEG/uprint-plugin",
-  "repository": "https://github.com/MahmudEG/uprint-plugin"
+  "repository": "https://github.com/MahmudEG/uprint-plugin",
+  "license": "MIT"
 }
